@@ -16,4 +16,4 @@ Welcome to the MLOps wiki!
 
 ### How to launch the `MlFlow` server using AWS and PostgreSQL
 
-* `mlflow server -h 0.0.0.0 -p 5000 --backend-store-uri postgresql://database_user:database_password@database-EndPoint:5432/mlfow_db --default-artifact-root s3://bucket_name`
+* `mlflow server -h 0.0.0.0 -p 5000 --backend-store-uri postgresql://database_user:database_password@database-EndPoint:5432/mlflow_db --default-artifact-root s3://bucket_name`
